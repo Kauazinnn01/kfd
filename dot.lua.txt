@@ -1,0 +1,10 @@
+local ScreenGui = Instance.new("ScreenGui")
+local Dot = Instance.new("Frame")
+
+ScreenGui.Parent = game:GetService("CoreGui")
+
+Dot.Parent = ScreenGui
+Dot.Size = UDim2.new(0, 2, 0, 2)
+Dot.Position = UDim2.new(0.5, 0, 0.5, 0)
+Dot.BackgroundColor3 = Color3.fromRGB(255,255,255)
+Dot.BorderSizePixel = 0
